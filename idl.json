@@ -1156,7 +1156,7 @@
             }
         },
         {
-            "name": "McmError",
+            "name": "McmErrorEnum",
             "type": {
                 "kind": "enum",
                 "variants": [
